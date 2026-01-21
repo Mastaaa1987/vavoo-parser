@@ -1,4 +1,4 @@
-# vavoo-parser
+pip install flask kivy kivymd pytz requests# vavoo-parser
 
 ## New fork
 
